@@ -31,12 +31,12 @@ React.render(<Table columns={columns} data={data} />, mountNode);
 # API文档
 Name|Type|Default|Description
 -|-|-|-
-id|String||div唯一标识
-name|String||div 名称
-scroll|Boolean|False|是否显示滚动条
+id|String||crossTable唯一标识
+name|String||crossTable名称
+drillable|Boolean|False|是否可钻取
 
 # 更新记录
 ## v1.2.3
 * 更新日期：2019-10-18
-* 更新记录：新增div滚动条选项
+* 更新记录：新增交叉表可钻取机制
 * 不在支持版本：v1.1.0之前的版本不支持此次更新

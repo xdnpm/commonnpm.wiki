@@ -3,15 +3,15 @@
 2. 【功能描述】可钻取的交叉表组件，行列均可实现钻取功能。
 # 安装方法
 ## Installing：
-`npm install --save vue-table-pagination`
+`npm install --save xd-table-cross`
 ## Import：
 ```import Vue from 'vue';
-import VueTablePagination from 'vue-table-pagination';
-Vue.use(VueTablePagination);
+import XdTableCross from 'xd-table-cross';
+Vue.use(XdTableCross);
 ```
 
 # 使用示例
-```import Table from 'rc-table';
+```import Table from 'xd-cross-table';
 const columns = [{
   title: 'Name', dataIndex: 'name', key:'name', width: 100,
 }, {

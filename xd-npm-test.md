@@ -3,17 +3,16 @@
 2. 【功能描述】可钻取的交叉表组件，行列均可实现钻取功能。
 # 安装方法
 ## Installing：
-`npm install --save vue-table-pagination
-`
+```npm install --save vue-table-pagination
+```
 ## Import：
-`import Vue from 'vue';`
-
-`import VueTablePagination from 'vue-table-pagination';`
-
-`Vue.use(VueTablePagination);`
+```import Vue from 'vue';
+import VueTablePagination from 'vue-table-pagination';
+Vue.use(VueTablePagination);
+```
 
 # 使用示例
-`import Table from 'rc-table';
+```import Table from 'rc-table';
 const columns = [{
   title: 'Name', dataIndex: 'name', key:'name', width: 100,
 }, {
@@ -28,13 +27,14 @@ const data = [
   { name: 'Rose', age: 36, address: 'some where', key:'2' },
 ];
 React.render(<Table columns={columns} data={data} />, mountNode);
-`
+```
 
 # API文档
-Name	Type	Default	Description
-id	String		div唯一标识
-name	String		div 名称
-scroll	Boolean	False	是否显示滚动条
+Name|Type|Default|Description
+-|-|-|-
+id|String||div唯一标识
+name|String||div 名称
+scroll|Boolean|False|是否显示滚动条
 
 # 更新记录
 ## v1.2.3

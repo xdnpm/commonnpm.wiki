@@ -3,8 +3,7 @@
 2. 【功能描述】可钻取的交叉表组件，行列均可实现钻取功能。
 # 安装方法
 ## Installing：
-```npm install --save vue-table-pagination
-```
+`npm install --save vue-table-pagination`
 ## Import：
 ```import Vue from 'vue';
 import VueTablePagination from 'vue-table-pagination';

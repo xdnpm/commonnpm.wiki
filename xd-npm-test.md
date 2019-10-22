@@ -9,8 +9,8 @@ npm install --save vue-table-pagination
 Import：
 import Vue from 'vue';
 import VueTablePagination from 'vue-table-pagination';
-Vue.use(VueTablePagination);
-`
+Vue.use(VueTablePagination);`
+
 # 使用示例
 `import Table from 'rc-table';
  
